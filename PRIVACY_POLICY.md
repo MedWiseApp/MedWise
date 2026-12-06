@@ -12,7 +12,8 @@ This policy explains what information the MedWise mobile app ("MedWise", "the ap
 - **Symptom checks go to our servers and to our AI provider** (OpenAI), which produce your results. We keep each check as your diagnosis history.
 - We do **not** sell your data, show advertising, or use analytics or advertising SDKs.
 - You must be **18 or older** to use MedWise.
-- To access, correct, export or delete your data, email **[cabir4006@gmail.com](mailto:cabir4006@gmail.com)**.
+- You can delete your account at any time in the app: **Menu → Account → Delete account**.
+- To access, correct or export your data, email **[cabir4006@gmail.com](mailto:cabir4006@gmail.com)**.
 
 ## 2. Information kept only on your phone
 
@@ -24,7 +25,7 @@ This policy explains what information the MedWise mobile app ("MedWise", "the ap
 | Emergency contacts (optional) | Names, relationship and phone numbers you type in. We never contact them. |
 | Scan history | Product code, name, expiry date and time of each medicine you scan |
 | Bookmarks and settings | Saved library articles, language, notification and alarm settings, time zone |
-| Consent record | Which version of the terms and consent you accepted, when and in which language |
+| Consent record | Which version of the terms and consent you accepted, when and in which language. Our servers also keep the version and the time (section 3). |
 
 This information is stored in the app's private storage on your device. It is deleted when you delete it in the app or uninstall the app. If your phone's own backup is turned on (Google backup on Android, iCloud on iPhone), your phone may include it in that backup under your Google or Apple account. MedWise has no access to those backups.
 
@@ -35,6 +36,7 @@ This information is stored in the app's private storage on your device. It is de
 | You run a symptom check | The symptoms you type or dictate, body areas, severity, duration, your language, and your age and sex if you have entered them | Each check and follow-up round, with the AI's suggestions and results, as your diagnosis history, linked to your account |
 | You scan or search for a medicine | The product code (GTIN) or the name you search for, your country and language. The batch number and expiry date are read on your phone and are not sent. | A catalogue of product codes and the medicine information found for them. It does not record who scanned them. |
 | You use your account | Your user ID, and a sign-in token from Firebase that also contains your email address | Your user ID, country, language, and when the account was created and last used |
+| You accept the terms and consent | The version of the terms and of the health-data consent you accepted | Which versions you accepted and when, as a record of your consent. This lets the app recognise your acceptance after you reinstall it. |
 | You buy a query pack | The product, the purchase token or transaction ID from Google Play or the App Store, the order ID, price and currency | These purchase details, the queries added to your balance and whether the purchase was refunded. We never receive your card details. |
 | Any request | Time, which part of the service was called, response status and similar technical details | Technical logs, for security and fixing problems |
 
@@ -87,7 +89,7 @@ Our servers and the providers above may be located outside your country, for exa
 ## 9. How long we keep it
 
 - **On your phone:** until you delete it in the app or uninstall the app.
-- **Diagnosis history and account details:** for as long as your account exists. When you ask us to delete your account, we delete them.
+- **Diagnosis history, consent records and account details:** for as long as your account exists. When you delete your account, we delete them.
 - **Purchase records:** for as long as tax and accounting law requires.
 - **Technical logs:** only as long as needed for security and fixing problems.
 
@@ -106,7 +108,13 @@ Depending on where you live (for example under the EU/UK GDPR, Turkey's KVKK or 
 
 To exercise any of these rights, email **[cabir4006@gmail.com](mailto:cabir4006@gmail.com)** from the email address linked to your account. We will reply within 30 days, or sooner where the law requires. You can also complain to your data protection authority, for example the Turkish Personal Data Protection Authority (KVKK), the Brazilian ANPD, or the authority in your EU/UK country.
 
-**Deleting your account:** email us as above with the subject "Delete my account". We will delete your account, your diagnosis history and your sign-in details, except purchase records we must keep by law. To remove the information kept on your phone, uninstall the app.
+**Deleting your account:** in the app, open **Menu → Account → Delete account** and confirm with your password or your Google account. This deletes, straight away:
+
+- on our servers: your diagnosis history, your consent records and your query balance;
+- on your phone: your profile, medicines, dose log, emergency contacts, scan history and consent record;
+- your sign-in account in Firebase Authentication.
+
+Records of purchases you made are kept only as tax and accounting law requires, and are no longer linked to your sign-in. Copies already in your phone's own backups (section 2) are managed by Google or Apple. If you can't use the app, email us as above with the subject "Delete my account" from the address linked to your account, and we will delete it for you.
 
 You can also edit or delete your profile, medicines, dose log and emergency contacts in the app at any time, and turn off permissions in your phone's settings.
 
