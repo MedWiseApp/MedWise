@@ -1,88 +1,123 @@
 # MedWise Privacy Policy
 
-**Effective date:** October 3, 2026
+**Effective date:** December 6, 2026
 
-This policy explains how the MedWise mobile app ("MedWise", "the app", "we", "us") collects, uses, stores and shares your information. It applies only to the MedWise app for Android and iOS. By creating an account or using the app you agree to the practices described here.
+This policy explains what information the MedWise mobile app ("MedWise", "the app", "we", "us") collects, where it is kept, who it is shared with and what your rights are. It applies to the MedWise app for Android and iOS. It goes together with the Terms of Use, Medical Disclaimer and health-data consent that you accept in the app before you can use it (consent version 1.0). You can read that text again at any time under **Menu → Info → Terms & medical disclaimer**.
 
-> **Medical disclaimer.** MedWise provides general health information and AI-generated suggestions. It is not a medical device and does not replace professional medical advice, diagnosis or treatment. In an emergency, contact your local emergency number.
+> **Medical disclaimer.** MedWise is an information and self-management tool. It is not a medical device and does not give medical advice, a diagnosis or treatment. AI results can be wrong. In an emergency, call your local emergency number.
 
-## 1. Information we collect
+## 1. At a glance
 
-| Category | What | Why |
+- **Your medical profile, medicines, dose log, emergency contacts and scan history stay on your phone.** MedWise does not send them to its servers, except your age and sex when you run a symptom check.
+- **Symptom checks go to our servers and to our AI provider** (OpenAI), which produce your results. We keep each check as your diagnosis history.
+- We do **not** sell your data, show advertising, or use analytics or advertising SDKs.
+- You must be **18 or older** to use MedWise.
+- To access, correct, export or delete your data, email **[cabir4006@gmail.com](mailto:cabir4006@gmail.com)**.
+
+## 2. Information kept only on your phone
+
+| What | Details |
+|---|---|
+| Medical profile (optional) | Name, age, sex, height, weight, blood type, allergies and medical conditions you enter |
+| Medicines | Name, dose, schedule and notes for each medicine you add, and reminder times |
+| Dose log | Doses you mark as taken or snoozed, used for adherence and streaks |
+| Emergency contacts (optional) | Names, relationship and phone numbers you type in. We never contact them. |
+| Scan history | Product code, name, expiry date and time of each medicine you scan |
+| Bookmarks and settings | Saved library articles, language, notification and alarm settings, time zone |
+| Consent record | Which version of the terms and consent you accepted, when and in which language |
+
+This information is stored in the app's private storage on your device. It is deleted when you delete it in the app or uninstall the app. If your phone's own backup is turned on (Google backup on Android, iCloud on iPhone), your phone may include it in that backup under your Google or Apple account. MedWise has no access to those backups.
+
+## 3. Information sent to our servers
+
+| When | What we receive | What we keep |
 |---|---|---|
-| Account information | Email address and password (or Google account identifier, name and email if you use Google Sign-In), phone number if you verify by one-time code, and a unique user ID. | Create and secure your account, verify you are a real user, and sync your data. |
-| Health profile (optional) | Age, sex, weight, allergies and medical conditions you enter. | Personalise the app and improve AI suggestions. |
-| Symptom information | Symptoms, body area, severity and duration you type or dictate, together with your age and sex, plus the AI results and follow-up messages. | Generate symptom suggestions and possible-condition lists, and keep your diagnosis history. |
-| Medication data | Medicines you add (name, dose, schedule, notes), reminder times, and a log of doses you mark as taken or snoozed. | Provide reminders, adherence streaks and reports. |
-| Medicine scan data | Barcode / data-matrix contents (product code, batch number, expiry date) and your scan history. Camera images are processed on your device and are not uploaded. | Identify medicines and read batch and expiry details. |
-| Emergency contacts (optional) | Names, relationship and phone numbers you enter. | Show your contacts inside the app. We do not contact them. |
-| Purchase information | Purchase tokens and order details from Google Play or the App Store for AI-quota top-ups. We do not receive your card number. | Verify purchases and credit your account. |
-| Usage and quota data | Number of AI queries used and remaining, subscription tier, and basic request logs such as timestamps and rate-limit counters. | Enforce plan limits and prevent abuse. |
-| Settings stored on your device | Language, notification and alarm preferences, and the device time zone. | Show the app in your language and fire reminders at the right time. |
+| You run a symptom check | The symptoms you type or dictate, body areas, severity, duration, your language, and your age and sex if you have entered them | Each check and follow-up round, with the AI's suggestions and results, as your diagnosis history, linked to your account |
+| You scan or search for a medicine | The product code (GTIN) or the name you search for, your country and language. The batch number and expiry date are read on your phone and are not sent. | A catalogue of product codes and the medicine information found for them. It does not record who scanned them. |
+| You use your account | Your user ID, and a sign-in token from Firebase that also contains your email address | Your user ID, country, language, and when the account was created and last used |
+| You buy a query pack | The product, the purchase token or transaction ID from Google Play or the App Store, the order ID, price and currency | These purchase details, the queries added to your balance and whether the purchase was refunded. We never receive your card details. |
+| Any request | Time, which part of the service was called, response status and similar technical details | Technical logs, for security and fixing problems |
 
-## 2. Device permissions
+We also keep your query balance: how many free and paid queries you have used and have left.
 
-- **Camera**: to scan medicine barcodes. Optional; you can enter codes manually.
-- **Microphone / speech recognition**: only when you tap the microphone button to dictate symptoms. Speech is converted to text by your device's speech-recognition service (which may be provided by Google or Apple); MedWise receives only the resulting text.
-- **Notifications, exact alarms, full-screen intents, wake lock, vibration, and receive-boot-completed**: to deliver medication reminders on time, show the ringing-alarm screen over the lock screen, and restore reminders after a reboot.
-- **Internet**: to sign in, sync data and reach the AI backend.
+## 4. Your account
 
-We do not collect your location, contacts, photos, files, or advertising ID.
+Sign-in is handled by **Google Firebase Authentication**. Depending on how you sign up, Firebase holds your email address and password (we never see your password), or your Google account name, email address and ID if you use Google Sign-In, and your phone number if you verify it with an SMS code.
 
-## 3. How we use information
+## 5. Device permissions
 
-- To provide the app's features: AI symptom analysis, medication reminders, medicine lookup, the clinical library, history and purchases.
-- To authenticate you, prevent fraud and abuse, and enforce usage limits. For example, a hashed form of your phone number is kept in a ledger so that deleting and recreating an account does not reset the free allowance.
-- To maintain, secure and debug the service.
-- To comply with legal obligations.
+- **Camera**: to read the barcode on a medicine pack. Images are processed on your phone and are not uploaded. You can type a code instead.
+- **Microphone and speech recognition**: only when you tap the microphone to describe your symptoms. Your phone's speech-recognition service (provided by Google or Apple) turns your speech into text; MedWise receives only the text.
+- **Notifications, exact alarms, full-screen alarm, wake lock, vibration, start after reboot**: to deliver medicine reminders on time, show the alarm screen and restore reminders after the phone restarts.
+- **Internet**: to sign in, run symptom checks, look up medicines and verify purchases.
 
-We do **not** sell your personal information, use it for advertising, or share it with data brokers. MedWise contains no advertising or third-party analytics SDKs.
+MedWise does not access your location (GPS), address book, photos or files, and does not use an advertising ID.
 
-## 4. Who we share data with
+## 6. Why we use it, and on what legal basis
 
-We share data only with service providers that process it on our behalf to run the app:
+| Purpose | Legal basis |
+|---|---|
+| Processing your health information (symptoms, age and sex) to produce symptom checks and keep your diagnosis history | Your **explicit consent**, given in the app (EU/UK GDPR art. 9(2)(a); KVKK art. 6; LGPD art. 11) |
+| Providing your account, medicine lookups, your query balance and purchases | Performing our agreement with you |
+| Security, preventing abuse and enforcing usage limits | Our legitimate interest in keeping the service safe and available |
+| Keeping purchase records | Our legal obligations, such as tax and accounting rules |
+
+We do not sell your personal information, use it for advertising, share it with data brokers, or profile you for marketing.
+
+## 7. Who we share it with
+
+We share information only with service providers that process it on our behalf to run the app:
 
 | Provider | Purpose | Data |
 |---|---|---|
-| Google Firebase (Authentication, Cloud Firestore) | Sign-in and cloud storage of your account, profile, medicines, dose log, contacts, scan history and diagnosis history | Account data and the health data listed above |
-| Google Sign-In | Optional sign-in with Google | Google account identifier, name, email |
-| MedWise backend server | Runs AI symptom analysis, medicine lookup, quota and purchase verification | Symptoms, body area, severity, duration, age, sex, language; medicine product codes (GTIN) and country; purchase tokens; your authentication token |
-| AI model provider(s) used by the backend | Generate symptom suggestions, possible conditions and medicine information | The symptom and demographic details above (not your name, email or user ID); for medicines not in our catalogue, the product code and country may be used in a web search |
-| Google Play / Apple App Store | Processing and verifying purchases | Purchase tokens and order details |
-| Device speech-recognition service | Voice dictation (only when you use it) | Audio you speak, processed by your device's OS provider |
+| **OpenAI** (United States) | Producing symptom suggestions and possible conditions, and medicine summaries, including web searches for medicines not in our catalogue | The symptom-check details in section 3 (not your name, email address or user ID); product code, country and medicine name |
+| **Google Firebase Authentication** and **Google Sign-In** | Sign-in | Your account details (section 4) |
+| **Google Play** and **Apple App Store** | Payments and purchase verification | Purchase and order details |
+| **Cloudflare** | Carrying the encrypted connection between the app and our servers | All requests to our servers, in transit |
+| Our server hosting provider | Running our servers and database | The information in section 3 |
+| Your phone's speech-recognition service (Google or Apple) | Voice entry of symptoms, only when you use it | The audio you speak |
+| **Google Fonts** | Downloading the app's typefaces | Your device's network address |
 
-We may also disclose information if required by law, to protect the rights, safety or security of users or the public, or in connection with a merger, acquisition or sale of the service.
+We may also disclose information if the law requires it, to protect the safety of users or the public, or as part of a merger, acquisition or sale of the service.
 
-## 5. Data storage, security and retention
+## 8. International transfers
 
-- Your account data is stored in Google Firebase with access rules that restrict each user to reading and writing only their own records. Quota, purchase and diagnosis records are written only by our backend.
-- Reminders and preferences are also stored on your device.
-- We keep your data for as long as your account is active. When your account is deleted (see Section 6), we delete or de-identify your personal data, except what we must keep for legal, fraud-prevention or accounting reasons, such as purchase records and the hashed quota ledger.
-- No method of transmission or storage is perfectly secure, and we cannot guarantee absolute security.
+Our servers and the providers above may be located outside your country, for example in the United States, where data protection laws may differ from yours. In the app you give your explicit consent to your health information being processed in this way, including transfer abroad.
 
-## 6. Your choices and rights
+## 9. How long we keep it
 
-- **Edit or delete** individual medicines, dose logs and emergency contacts inside the app. You can edit your health profile at any time or leave it blank.
-- **Permissions** can be revoked in your device's system settings. Features that depend on them will stop working.
-- **Access, correction, export and account deletion:** email [help@medwise.app](mailto:help@medwise.app) from the address linked to your account. We will respond within 30 days. Deleting your account removes your profile, medicines, dose log, contacts, scan history and diagnosis history.
-- Depending on where you live (for example the EEA, UK or California) you may have additional rights, including to object to or restrict processing, withdraw consent, and lodge a complaint with your data-protection authority. Contact us to exercise them.
+- **On your phone:** until you delete it in the app or uninstall the app.
+- **Diagnosis history and account details:** for as long as your account exists. When you ask us to delete your account, we delete them.
+- **Purchase records:** for as long as tax and accounting law requires.
+- **Technical logs:** only as long as needed for security and fixing problems.
 
-## 7. Health data and consent
+## 10. Security
 
-Symptoms, medications, allergies and conditions are health information. We process them only to provide the features you request, based on your consent when you enter the data. You can withdraw consent by deleting the data or your account. MedWise is not a healthcare provider and is not a "covered entity" under HIPAA.
+Since the December 2026 update, the app connects to our servers only over encrypted (HTTPS) connections. Earlier versions of the app did not, so please keep the app up to date. Sign-in and purchases always use the encrypted services of Google and Apple. Access to our servers and database is limited to the people who run MedWise. No method of transmission or storage is completely secure, and we cannot guarantee absolute security.
 
-## 8. Children
+## 11. Your rights
 
-MedWise is not directed to children under 13 (or under 16 where local law requires), and we do not knowingly collect their personal information. If you believe a child has provided us data, contact us and we will delete it.
+Depending on where you live (for example under the EU/UK GDPR, Turkey's KVKK or Brazil's LGPD), you can:
 
-## 9. International transfers
+- access the personal data we hold about you and get a copy of it;
+- have it corrected or deleted;
+- object to or restrict its processing;
+- withdraw your consent at any time. This does not affect processing already carried out, but you will not be able to use the features that need your health information.
 
-Our service providers may process data in countries other than your own, including the United States. Where required, we rely on appropriate safeguards for such transfers.
+To exercise any of these rights, email **[cabir4006@gmail.com](mailto:cabir4006@gmail.com)** from the email address linked to your account. We will reply within 30 days, or sooner where the law requires. You can also complain to your data protection authority, for example the Turkish Personal Data Protection Authority (KVKK), the Brazilian ANPD, or the authority in your EU/UK country.
 
-## 10. Changes to this policy
+**Deleting your account:** email us as above with the subject "Delete my account". We will delete your account, your diagnosis history and your sign-in details, except purchase records we must keep by law. To remove the information kept on your phone, uninstall the app.
 
-We may update this policy. The effective date above shows the latest version, and we will notify you in the app of material changes.
+You can also edit or delete your profile, medicines, dose log and emergency contacts in the app at any time, and turn off permissions in your phone's settings.
 
-## 11. Contact
+## 12. Age limit
 
-Questions or requests: [help@medwise.app](mailto:help@medwise.app)
+You must be at least 18 years old, or the age of majority where you live, to create an account. MedWise is not intended for children. If you believe a child has given us personal data, contact us and we will delete it.
+
+## 13. Changes to this policy
+
+We may update this policy. The effective date at the top shows the current version. If we make important changes to how your data is used, the app will ask you to review and accept them again before you continue.
+
+## 14. Contact
+
+Questions or requests: **[cabir4006@gmail.com](mailto:cabir4006@gmail.com)**
